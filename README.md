@@ -2,12 +2,6 @@
 
 An MCP server that exposes GOV.UK Design System documentation to AI agents.
 
-## Installation
-
-```bash
-pip install -e .
-```
-
 ## Usage
 
 ### Claude Desktop
@@ -18,7 +12,8 @@ Add to `claude_desktop_config.json`:
 {
   "mcpServers": {
     "govuk-design-system": {
-      "command": "govuk-design-system-mcp"
+      "command": "uvx",
+      "args": ["govuk-design-system-mcp"]
     }
   }
 }
@@ -32,7 +27,8 @@ Add to `.vscode/mcp.json`:
 {
   "servers": {
     "govuk-design-system": {
-      "command": "govuk-design-system-mcp"
+      "command": "uvx",
+      "args": ["govuk-design-system-mcp"]
     }
   }
 }
